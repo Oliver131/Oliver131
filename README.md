@@ -21,7 +21,7 @@ Elon University - Expected Graduation May 2028
   - Statistics & Business Administration Minors
 
 Connect with me
-  - [Linkedin](in/oliver-jaffe-8b4126260)
+  - [Linkedin](https://www.linkedin.com/in/oliver-jaffe-8b4126260)
 
 <!--
 **Oliver131/Oliver131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
