@@ -14,6 +14,7 @@ Tools:
 Certifications:
   - Elon’s Advanced Data Competency Certification
   - Elon’s Programming in R Certification
+  - SAS 9.4 Programming Fundamentals Certification
 
 Education:
 Elon University - Expected Graduation May 2028
