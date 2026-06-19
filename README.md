@@ -1,7 +1,5 @@
 Hi, I’m Oliver Jaffe. I’m a Sport Management & Data Analytics student at Elon University and aspiring Sports Analytics professional who is passionate about using data, technology, and statistical modeling to better understand performance, development, and decision-making in sports.
 
-I’m currently focused on NBA player development research, where I analyze how early-career workload impacts long-term performance using regression analysis and predictive modeling.
-
 I’m interested in sports analytics, performance modeling, player evaluation, and turning complex datasets into clear, actionable insights.
 
 Tools:
@@ -19,7 +17,7 @@ Certifications:
 Education:
 Elon University - Expected Graduation May 2028
   - B.S. Sport Management & Data Analytics Majors
-  - Statistics & Business Administration Minors
+  - Business Administration and Statistics Minors
 
 Connect with me
   - [Linkedin](https://www.linkedin.com/in/oliver-jaffe-8b4126260)
