@@ -3,16 +3,20 @@ Hi, I’m Oliver Jaffe. I’m a Sport Management & Data Analytics student at Elo
 I’m interested in sports analytics, performance modeling, player evaluation, and turning complex datasets into clear, actionable insights.
 
 Tools:
-  - Microsoft Excel
-  - Python
   - R
+  - SQL
+  - Python
   - SAS
   - Tableau
+  - Microsoft Excel
 
 Certifications:
   - Elon’s Advanced Data Competency Certification
   - Elon’s Programming in R Certification
   - SAS 9.4 Programming Fundamentals Certification
+  - Microsoft Office Specialist: Excel Associate (Office 2019) Certification
+  - Microsoft Office Specialist: Microsoft Excel Expert (Office 2019) Certification
+  - Salesforce Certified Tableau Desktop Foundations
 
 Education:
 Elon University - Expected Graduation May 2028
